@@ -11,8 +11,8 @@
 			</Synonym>
 			<Comment>Тесты идемпотентного создания элементов формы</Comment>
 			<Global>false</Global>
-			<ClientManagedApplication>false</ClientManagedApplication>
-			<Server>true</Server>
+			<ClientManagedApplication>true</ClientManagedApplication>
+			<Server>false</Server>
 			<ExternalConnection>false</ExternalConnection>
 			<ClientOrdinaryApplication>false</ClientOrdinaryApplication>
 			<ServerCall>false</ServerCall>
