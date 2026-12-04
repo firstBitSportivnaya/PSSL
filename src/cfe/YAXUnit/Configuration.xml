@@ -105,7 +105,6 @@
 			<CommonModule>ОМ_ИнтеграцииСлужебный</CommonModule>
 			<CommonModule>ОМ_ИнтеграцииСервер</CommonModule>
 			<CommonModule>ОМ_ИнтеграцииШина</CommonModule>
-			<CommonModule>ОМ_НастройкиИнтеграцииКлиент</CommonModule>
 			<CommonModule>ОМ_ОбщегоНазначенияВызовСервера</CommonModule>
 			<CommonModule>ОМ_ОбщегоНазначенияСервер</CommonModule>
 			<CommonModule>ОМ_ОтложенноеПроведениеДокументов</CommonModule>
@@ -230,7 +229,6 @@
 			<CommonModule>ЮТЧитательСлужебныйВызовСервера</CommonModule>
 			<CommonModule>ЮТЧитательСлужебныйКлиент</CommonModule>
 			<CommonModule>ОМ_СхемыЗапросов</CommonModule>
-			<Catalog>пбп_НастройкиИнтеграции</Catalog>
 			<DataProcessor>ЮТHTTPServiceRequest</DataProcessor>
 			<DataProcessor>ЮТHTTPОтвет</DataProcessor>
 			<DataProcessor>ЮТHTTPСервисЗапрос</DataProcessor>
