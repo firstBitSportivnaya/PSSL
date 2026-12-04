@@ -113,6 +113,7 @@
 			<CommonModule>ОМ_ВиджетыКлиентСервер</CommonModule>
 			<CommonModule>ОМ_ВиджетыРабочийСтол</CommonModule>
 			<CommonModule>пбп_ВиджетыПереопределяемый</CommonModule>
+			<CommonModule>пбп_ВиджетыСлужебный</CommonModule>
 			<CommonModule>ЮТАлюр</CommonModule>
 			<CommonModule>ЮТАсинхроннаяОбработкаСлужебныйКлиент</CommonModule>
 			<CommonModule>ЮТВнешниеОбработкиСлужебныйСервер</CommonModule>

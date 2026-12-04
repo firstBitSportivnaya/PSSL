@@ -420,6 +420,8 @@
 			<EventSubscription>пбп_ДокументыПередЗаписью</EventSubscription>
 			<EventSubscription>пбп_ДокументыПриЗаписи</EventSubscription>
 			<EventSubscription>пбп_ДокументыПриКопировании</EventSubscription>
+			<EventSubscription>пбп_НастройкаОтбораВиджетовПередЗаписью</EventSubscription>
+			<EventSubscription>пбп_НастройкаОтбораВиджетовПередУдалением</EventSubscription>
 			<EventSubscription>пбп_СправочникиОбработкаЗаполнения</EventSubscription>
 			<EventSubscription>пбп_СправочникиОбработкаПроверкиЗаполнения</EventSubscription>
 			<EventSubscription>пбп_СправочникиПередЗаписью</EventSubscription>
