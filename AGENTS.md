@@ -6,7 +6,6 @@
 
 - Конфигурация `ПроектнаяБиблиотекаПодсистем`: `src/cf` (формат Конфигуратора, source-set `main`). Не подставлять факты типовых ERP / УТ.
 - Расширение тестов YAxUnit **25.12**: `src/cfe/YAXUnit` (имя в метаданных `YAXUNIT`, source-set `YAXUNIT`). Руководство — `docs/РуководствоПоНаписаниюТестовYAxUnit.md`.
-- Перед запуском YaXUnit проверить в тестовой ИБ, что у установленного расширения `YAXUNIT` выключен безопасный режим. В безопасном режиме расширение не может прочитать файл параметров запуска.
 - Обработка первого внедрения — `src/epf`. Фичи Vanessa Automation — `features/`, порядок прогона — `СписокФичДляВыполнения` в `tools/VBParams.json` (правило добавления — skill `pssl-library`).
 - Платформа разработки 8.3.27, режим совместимости 8.3.24.
 - CI — Jenkins (`Jenkinsfile`, `jobConfiguration.json`): синтаксис, smoke, YaXUnit, BDD, SonarQube (`sonar-project.properties`, `.bsl-language-server.json`).
