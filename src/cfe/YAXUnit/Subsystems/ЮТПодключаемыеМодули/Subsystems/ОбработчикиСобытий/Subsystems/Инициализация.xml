@@ -22,7 +22,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ЮТОкружениеСлужебныйКлиентСервер</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ЮТПодражательСлужебный</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ЮТТестовыеДанныеСлужебный</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.пбп_ИнициализацияТестов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
